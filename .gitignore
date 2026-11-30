@@ -20,3 +20,6 @@ _site/
 Thumbs.db
 .idea/
 .vscode/
+
+# test용 깨진 파일
+config/users_broken.json
